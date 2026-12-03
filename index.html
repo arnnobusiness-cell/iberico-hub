@@ -42,7 +42,14 @@ h1,h2,h3,.brand,.date,.column-title,.card h4,.week-toggle{font-family:'Playfair 
 @media (max-width:720px){
 header .brand{gap:7px;letter-spacing:.02em}header .brand img{width:37px!important;height:37px!important}
 header .season{max-width:145px;line-height:1.25}
-.online-grid{min-width:780px}
+.online-scroll{overflow:visible;padding-bottom:0}
+.online-grid{min-width:0;gap:3px}
+.grid-weekday span{display:none}
+.grid-weekday abbr{display:inline}
+.online-day{min-height:64px;padding:5px 1px;text-align:center;align-items:center}
+.online-day strong{font-size:18px}
+.online-format{font-size:10px;overflow-wrap:anywhere;line-height:1.15}
+.online-title{display:none}
 .calendar-toolbar{align-items:flex-start}
 .day-detail{margin-left:0;margin-right:0;padding:14px}
 .material-card h3{line-height:1.15;overflow-wrap:anywhere}
